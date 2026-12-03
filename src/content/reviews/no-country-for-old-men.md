@@ -4,6 +4,7 @@ director: Joel & Ethan Coen
 year: 2007
 slug: no-country-for-old-men
 date: 2026-12-03
+publishedAt: '2026-12-03T06:34:17-05:00'
 rating: 4
 favorite: false
 medium: Film
