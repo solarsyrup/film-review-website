@@ -9,6 +9,7 @@ rating: 4
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-no-country-for-old-men.jpg
 ---
 Yesterday, I watched No Country for Old Men, and I enjoyed it. I first found out about the movie through the usual online posts and memes. Specifically, I kept seeing clips of the scene where Anton Chigurh asks the clerk how much he has ever lost on a coin toss.
 
