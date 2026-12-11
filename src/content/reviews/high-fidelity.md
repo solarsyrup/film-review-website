@@ -4,6 +4,7 @@ director: Stephen Frears
 year: 2000
 slug: high-fidelity
 date: 2026-12-10
+publishedAt: '2026-12-10T19:17:18-05:00'
 rating: 3
 favorite: false
 medium: Film
