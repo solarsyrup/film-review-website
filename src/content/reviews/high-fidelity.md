@@ -9,6 +9,7 @@ rating: 3
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-high-fidelity.jpg
 ---
 Last week, my dad and I had some time to kill while visiting family in Illinois, so we went to two record stores that day. On the way to the actual event that evening, my dad asked me if I had ever seen High Fidelity. I told him I hadn’t and asked what it was about. He explained that it was about a record store owner and his antics. Today, I asked him if he wanted to watch it with me, but he said he wanted to play some video games instead. He did, however, lend me the DVD, so I plugged my DVD player into my computer and gave it a watch.
 
