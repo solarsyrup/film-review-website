@@ -9,6 +9,7 @@ rating: 4.5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-sunrise-on-the-reaping.jpg
 ---
 Recently, I've been talking into my phone to record these journal entries, cleaning them up, and posting them. It really gets the point across in a more conversational manner. Honestly, I don't know which one I prefer. I like the shorter, less formal, voice reviews, but I also like it when I can think of more words to use that are ordinarily outside of my vernacular (see what I did there?). I usually write more when I type and I personally believe it's of higher quality, but on the flip side, it does take a lot more effort, and if I get burnt out then that means no more entries period.
 
