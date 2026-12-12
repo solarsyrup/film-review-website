@@ -4,6 +4,7 @@ director: Francis Lawrence
 year: 2026
 slug: sunrise-on-the-reaping
 date: 2026-12-11
+publishedAt: '2026-12-11T23:16:09-05:00'
 rating: 4.5
 favorite: false
 medium: Film
