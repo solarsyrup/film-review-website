@@ -4,6 +4,7 @@ director: Daniels
 year: 2022
 slug: everything-everywhere-all-at-once
 date: 2026-12-13
+publishedAt: '2026-12-13T17:31:05-05:00'
 rating: 4.5
 favorite: false
 medium: Film
