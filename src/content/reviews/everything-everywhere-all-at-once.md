@@ -9,6 +9,7 @@ rating: 4.5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-everything-everywhere-all-at-once.jpg
 ---
 On the way back from the Illinois trip discussed in [my review](https://afterthecredits.pages.dev/reviews/high-fidelity/) for *High Fidelity* (2000), my dad put on an audiobook. This was Never Say Die by Ke Huy Quan, and we finished almost the whole thing over the course of the day. Granted, it was an extremely long day, due to the journey by car from Illinois to Vermont.
 
