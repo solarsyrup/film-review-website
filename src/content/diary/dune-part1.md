@@ -3,6 +3,7 @@ title: Dune
 slug: dune-part1
 medium: Film
 date: 2026-12-16
+publishedAt: '2026-12-17T19:45:11-05:00'
 year: 2021
 creator: Denis Villeneuve
 favorite: false
