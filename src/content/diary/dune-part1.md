@@ -11,4 +11,5 @@ note: >-
   The first hour is so much more boring than I remember it being 5 years ago. Oh
   well
 autoPoster: true
+cover: /images/posters/diary-dune-part1.jpg
 ---
