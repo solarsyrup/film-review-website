@@ -4,6 +4,7 @@ director: Joe & Anthony Russo
 year: 2026
 slug: doomsday
 date: 2026-12-18
+publishedAt: '2026-12-19T00:36:33-05:00'
 rating: 3.5
 favorite: false
 medium: Film
