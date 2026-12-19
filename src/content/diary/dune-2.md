@@ -12,4 +12,5 @@ note: >-
   Very good. Very unique too. Catching up before I see Dune: Part Three tomorrow
   👀. Muad'Dib is a tuff ass name I can't lie.
 autoPoster: true
+cover: /images/posters/diary-dune-2.jpg
 ---
