@@ -7,8 +7,7 @@ intro: >-
   A journal of mostly films, but also other art I experience. The art is ranked
   out of five stars, though it is mostly subjective and is derived from my
   enjoyment or "dedication" to a work or film.
-todaysPhrase: "\"Make It Rain\""
-todaysPhraseUpdatedAt: '2026-12-18T22:40:32-05:00'
+todaysPhrase: "\"C'est la vie\""
 currentlyWatching: The Sopranos
 currentlyReading: Purple Haze Feedback
 currentlyListening: Mm..Food
