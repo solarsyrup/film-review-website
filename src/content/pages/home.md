@@ -8,6 +8,7 @@ intro: >-
   out of five stars, though it is mostly subjective and is derived from my
   enjoyment or "dedication" to a work or film.
 todaysPhrase: "\"C'est la vie\""
+todaysPhraseUpdatedAt: '2026-12-18T22:41:45-05:00'
 currentlyWatching: The Sopranos
 currentlyReading: Purple Haze Feedback
 currentlyListening: Mm..Food
