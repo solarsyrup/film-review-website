@@ -9,6 +9,7 @@ rating: 3.5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-doomsday.jpg
 ---
 After *Dune: Part Three*, the gang and I (pictured below) had a hearty meal at Chili's. Then, it was off to Shaw's to grab snacks. With barely any money and well above my calorie budget, I didn't buy any snacks, though I did buy a lime energy drink thing. I'm not a huge fan of energy drinks, but those things are good. That's not to say I hate energy drinks, I think they're good, but I don't really *need* the energy so I might as well not drink them if that makes sense. 
 
