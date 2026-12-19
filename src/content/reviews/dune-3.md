@@ -4,6 +4,7 @@ director: Denis Villeneuve
 year: 2026
 slug: dune-3
 date: 2026-12-18
+publishedAt: '2026-12-18T23:58:08-05:00'
 rating: 4
 favorite: false
 medium: Film
