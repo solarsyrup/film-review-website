@@ -4,18 +4,18 @@ director: Joe & Anthony Russo
 year: 2026
 slug: doomsday
 date: 2026-12-18
-publishedAt: '2026-12-19T00:36:33-05:00'
+publishedAt: 2026-12-19T00:36:33-05:00
 rating: 3.5
 favorite: false
 medium: Film
-autoPoster: true
 cover: /images/posters/reviews-doomsday.jpg
+autoPoster: true
 ---
 After *Dune: Part Three*, the gang and I (pictured below) had a hearty meal at Chili's. Then, it was off to Shaw's to grab snacks. With barely any money and well above my calorie budget, I didn't buy any snacks, though I did buy a lime energy drink thing. I'm not a huge fan of energy drinks, but those things are good. That's not to say I hate energy drinks, I think they're good, but I don't really *need* the energy so I might as well not drink them if that makes sense. 
 
 ![](/images/unnamed.jpg)
 
-\*Aforementioned "gang", I'm the one throwing up deuces second on the left.
+> *\*Aforementioned "gang", I'm the one throwing up deuces second on the left.*
 
 After finessing our way through the long line to enter the theater, we found excellent seats, with the entire screen within view and centered. As to be expected at 7:15 on opening night, it got really packed in there.
 
