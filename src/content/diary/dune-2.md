@@ -3,6 +3,7 @@ title: "Dune: Part Two"
 slug: dune-2
 medium: Film
 date: 2026-12-17
+publishedAt: '2026-12-18T22:37:54-05:00'
 year: 2024
 creator: Denis Villeneuve
 rating: 4
