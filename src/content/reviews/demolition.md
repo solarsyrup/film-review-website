@@ -1,13 +1,14 @@
 ---
 title: Demolition
 director: Jean-Marc Vallée
-year: 2015
+year: 2016
 slug: demolition
 date: 2026-12-19
 publishedAt: 2026-12-19T23:50:16-05:00
 rating: 4.5
 favorite: false
 medium: Film
+tmdbId: 303991
 autoPoster: true
 ---
 First one of these films that I've been recommended to watch. I really don't have much more to say here. Thanks Aidan!
