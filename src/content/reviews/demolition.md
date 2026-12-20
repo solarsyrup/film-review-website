@@ -4,6 +4,7 @@ director: Jean-Marc Vallée
 year: 2015
 slug: demolition
 date: 2026-12-19
+publishedAt: '2026-12-19T23:50:16-05:00'
 rating: 4.5
 favorite: false
 medium: Film
