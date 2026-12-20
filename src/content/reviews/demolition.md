@@ -10,6 +10,7 @@ favorite: false
 medium: Film
 tmdbId: 303991
 autoPoster: true
+cover: /images/posters/reviews-demolition.jpg
 ---
 First one of these films that I've been recommended to watch. I really don't have much more to say here. Thanks Aidan!
 
