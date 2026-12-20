@@ -4,7 +4,7 @@ director: Jean-Marc Vallée
 year: 2015
 slug: demolition
 date: 2026-12-19
-publishedAt: '2026-12-19T23:50:16-05:00'
+publishedAt: 2026-12-19T23:50:16-05:00
 rating: 4.5
 favorite: false
 medium: Film
@@ -26,7 +26,7 @@ Davis, contrarily, was uncomfortably emotionless when Julia died. He reveals thi
 
 A part of the plot I mentioned before was Karen and her twelve-year-old son, Chris. Karen seemed like she would have been a replacement for Julia, a love interest who Davis would have loved as Julia loved him. Instead, they form a platonic relationship and are friends who console each other through their struggles. Karen guides Davis's rebirth as somebody who lives out of love of life and in an honest and true to himself rather than somebody living out of convenience and even out of spite.
 
- Chris is sort of like Hayato Kawajiri from *Diamond Is Unbreakable,* in that he acts unusually and suspiciously mature for his age. Despite being only twelve, he is shown to be rebellious. I don't think rebellious is the right word, he is more of a nonconformist if that makes sense. He is suspended from school at his introduction, swears like a sailor, and smokes cigarettes. He is even shown with a gun at one point, aiming at a target in the mirror. Davis becomes a sort of mentor figure, and has Chris shoot him with a bulletproof vest on both to let Chris shoot something, and to let himself himself to feel pain in order to stop feeling numb to everything in his life.
+ Chris is sort of like Hayato Kawajiri from *Diamond Is Unbreakable,* in that he acts unusually and suspiciously mature for his age. Despite being only twelve, he is shown to be rebellious. I don't think rebellious is the right word, he is more of a nonconformist if that makes sense. He is suspended from school at his introduction, swears like a sailor, and smokes cigarettes. He is even shown with a gun at one point, aiming at a target in the mirror. Davis becomes a sort of mentor figure, and has Chris shoot him with a bulletproof vest on both to let Chris shoot something, and to let himself feel pain in order to stop feeling numb to everything in his life.
 
 Chris reveals to Davis that he is gay, and upon coming out at school against Davis's advice to wait, is beaten up by six classmates and hospitalized. I thought this was a sort of microcosm of the themes of self-discovery, grief and aftermath of being the truest form of one's self.
 
