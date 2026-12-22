@@ -9,6 +9,7 @@ rating: 5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-grand-budapest-hotel.jpg
 ---
 I watched The Grand Budapest Hotel last night because I’ve heard it’s good. A friend of mine had watched it recently, and I figured I’d give it a shot. And it was a masterpiece. I’m not gonna sugarcoat it or anything. It was just a goddamn good movie.
 
