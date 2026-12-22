@@ -4,6 +4,7 @@ director: Wes Anderson
 year: 2014
 slug: grand-budapest-hotel
 date: 2026-12-21
+publishedAt: '2026-12-22T14:23:00-05:00'
 rating: 5
 favorite: false
 medium: Film
