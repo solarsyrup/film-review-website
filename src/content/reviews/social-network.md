@@ -4,6 +4,7 @@ director: David Fincher
 year: 2010
 slug: social-network
 date: 2026-12-22
+publishedAt: '2026-12-23T00:33:35-05:00'
 rating: 3.5
 favorite: false
 medium: Film
