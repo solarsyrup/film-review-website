@@ -9,6 +9,7 @@ rating: 3.5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-social-network.jpg
 ---
 Last night I watched The Social Network, and I thought it was good. Not remarkable, but good. It was very dramatic, and I did enjoy the actors and the plot. But I had a few, not necessarily gripes, but things that I feel could have been done differently.
 
