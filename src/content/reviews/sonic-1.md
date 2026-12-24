@@ -9,6 +9,7 @@ rating: 3
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-sonic-1.jpg
 ---
 Last night I watched Sonic the Hedgehog, and it was good. The first time I saw this movie was in theaters in 2020. It was after school in third grade, sometime in February or March. I remember seeing a couple of my friends from class there, which was pretty crazy. It was a medium-sized town, so seeing people I knew at the theater, especially friends from third grade, was strange. I guess a good way to look at this movie is through the lens of third grade.
 
