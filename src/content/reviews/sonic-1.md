@@ -4,6 +4,7 @@ director: Jeff Fowler
 year: 2020
 slug: sonic-1
 date: 2026-12-24
+publishedAt: '2026-12-23T20:46:41-05:00'
 rating: 3
 favorite: false
 medium: Film
