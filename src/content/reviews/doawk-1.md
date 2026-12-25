@@ -4,6 +4,7 @@ director: Thor Freudenthal
 year: 2010
 slug: doawk-1
 date: 2026-12-24
+publishedAt: '2026-12-25T12:16:26-05:00'
 rating: 3.5
 favorite: false
 medium: Film
