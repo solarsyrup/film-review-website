@@ -8,6 +8,7 @@ rating: 5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-its-a-wonderful-life.jpg
 ---
 Last night I watched It’s a Wonderful Life, which has become a Christmas Eve tradition for me and my family. And honestly, it’s rather perfect.
 
