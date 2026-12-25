@@ -9,6 +9,7 @@ rating: 3.5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-doawk-1.jpg
 ---
 I watched Diary of a Wimpy Kid, and I’ve seen it a few times before. It’s a really funny movie that I keep coming back to. I think what makes this movie so rewatchable and relatable is Greg Heffley himself and his dynamics with the characters around him.
 
