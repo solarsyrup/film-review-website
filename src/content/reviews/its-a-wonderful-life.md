@@ -4,6 +4,7 @@ director: Frank Capra
 year: 1946
 slug: its-a-wonderful-life
 date: 2026-12-25
+publishedAt: '2026-12-25T12:21:41-05:00'
 rating: 5
 favorite: false
 medium: Film
