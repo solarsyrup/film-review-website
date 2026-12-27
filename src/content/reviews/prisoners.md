@@ -4,6 +4,7 @@ director: Denis Villeneuve
 year: 2013
 slug: prisoners
 date: 2026-12-26
+publishedAt: '2026-12-27T16:32:26-05:00'
 rating: 4
 favorite: false
 medium: Film
