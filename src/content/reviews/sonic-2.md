@@ -9,6 +9,7 @@ rating: 3.5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-sonic-2.jpg
 ---
 As I began the annual Christmas break trip to Ohio via car, I realized now is a good a time as ever to watch movies, and you best believe that is what I did. I watched the sequel to a movie I watched the other day.
 
