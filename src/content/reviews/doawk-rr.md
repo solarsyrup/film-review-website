@@ -4,6 +4,7 @@ director: David Bowers
 year: 2011
 slug: doawk-rr
 date: 2026-12-25
+publishedAt: '2026-12-27T15:50:34-05:00'
 rating: 3.5
 favorite: false
 medium: Film
