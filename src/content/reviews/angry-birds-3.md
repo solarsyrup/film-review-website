@@ -9,6 +9,7 @@ rating: 3
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-angry-birds-3.jpg
 ---
 ‘Twas the afternoon of Christmas Day. I receive a text from the group chat, reading something along the lines of: “angry birds 3 at 6:30???” with 3 thumbs up reactions. I talk to my parents before our Christmas dinner (which usually takes place around 3:00) about it, and unbeknownst to me, they have made plans to see *Avengers: Doomsday* at 4:15, at a different theater. 
 
