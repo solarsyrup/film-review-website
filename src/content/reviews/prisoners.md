@@ -9,6 +9,7 @@ rating: 4
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-prisoners.jpg
 ---
 I was at a rest stop on my Ohio trip when I got a text from my friend Aidan recommending me *Prisoners*  because it had Jake Gyllenhal, an actor we both hold in high regards. Seeing as I had nothing better to do for the remaining 5 hours in the car, I watched the film.
 
