@@ -4,6 +4,7 @@ director: Jeff Fowler
 year: 2022
 slug: sonic-2
 date: 2026-12-26
+publishedAt: '2026-12-27T16:22:38-05:00'
 rating: 3.5
 favorite: false
 medium: Film
