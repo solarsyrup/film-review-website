@@ -9,6 +9,7 @@ rating: 3.5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-doawk-rr.jpg
 ---
 ‘Twas the morning of Christmas, after the festivities had ended. I cozy into my couch, grab the remote, and turn on the television, wrapped by a snowflake covered blanket. I turn on the sequel to the movie I had watched a few days prior.
 
