@@ -4,6 +4,7 @@ director: John Rice
 year: 2026
 slug: angry-birds-3
 date: 2026-12-25
+publishedAt: '2026-12-27T16:12:15-05:00'
 rating: 3
 favorite: false
 medium: Film
