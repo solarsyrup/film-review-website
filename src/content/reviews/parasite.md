@@ -4,6 +4,7 @@ director: Bong Joon Ho
 year: 2019
 slug: parasite
 date: 2026-12-29
+publishedAt: '2026-12-29T16:08:11-05:00'
 rating: 5
 favorite: false
 medium: Film
