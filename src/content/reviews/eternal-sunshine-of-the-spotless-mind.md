@@ -8,6 +8,7 @@ rating: 4.5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-eternal-sunshine-of-the-spotless-mind.jpg
 ---
 Last night I was sitting in the hotel Airbnb after a long day and turned on a film I had sitting in my watchlist for a while, *Eternal Sunshine of the Spotless Mind* and it really impressed me. Let’s get into the meat and potatoes here.
 
