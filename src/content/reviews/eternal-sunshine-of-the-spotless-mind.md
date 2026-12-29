@@ -4,6 +4,7 @@ director: Michel Gondry
 year: 2004
 slug: eternal-sunshine-of-the-spotless-mind
 date: 2026-12-28
+publishedAt: '2026-12-29T15:52:50-05:00'
 rating: 4.5
 favorite: false
 medium: Film
