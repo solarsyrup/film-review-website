@@ -9,6 +9,7 @@ rating: 5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-parasite.jpg
 ---
 I was at my good friend Aidan’s house while on this trip to Ohio, where we had planned to watch a few movies. While contemplating on what to watch, I brought up Parasite having watched it earlier in the year, in March I believe. 
 
