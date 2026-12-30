@@ -4,6 +4,7 @@ director: David Bower
 year: 2012
 slug: doawk-dog-days
 date: 2026-12-30
+publishedAt: '2026-12-30T11:30:44-05:00'
 rating: 3.5
 favorite: false
 medium: Film
