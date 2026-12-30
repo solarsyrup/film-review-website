@@ -9,6 +9,7 @@ rating: 3.5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-doawk-dog-days.jpg
 ---
 *The Diary of a Wimpy Kid* franchise is a sort of my generation’s Bible. It’s full of stories and references that everybody gets. I could talk about The Cheese Touch and people would know what I’m talking about. I’ve been to the state fair and saw a ride that looked like the Cranium Shaker and when I say it it makes sense.
 
