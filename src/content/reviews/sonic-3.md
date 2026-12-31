@@ -4,6 +4,7 @@ director: Jeff Fowler
 year: 2026
 slug: sonic-3
 date: 2026-12-30
+publishedAt: '2026-12-31T16:49:00-05:00'
 rating: 3.5
 favorite: false
 medium: Film
