@@ -9,6 +9,7 @@ rating: 4.5
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-club-kid.jpg
 ---
 Today I watched Club Kid after a friend recommended it to me, and it was really good.
 
