@@ -4,6 +4,7 @@ director: Jordan Firstman
 year: 2026
 slug: club-kid
 date: 2026-12-30
+publishedAt: '2026-12-31T16:44:29-05:00'
 rating: 4.5
 favorite: false
 medium: Film
