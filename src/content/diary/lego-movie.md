@@ -3,6 +3,7 @@ title: The Lego Movie
 slug: lego-movie
 medium: Film
 date: 2026-12-31
+publishedAt: '2027-01-01T23:33:20-05:00'
 year: 2014
 creator: Phil Lord and Christopher Miller
 rating: 4.5
