@@ -4,6 +4,7 @@ director: Jake Kasdan
 year: 2026
 slug: jumanji-3
 date: 2027-01-02
+publishedAt: '2027-01-02T00:11:10-05:00'
 rating: 3
 favorite: false
 medium: Film
