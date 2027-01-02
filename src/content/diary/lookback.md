@@ -12,4 +12,5 @@ note: >-
   very very good. totally forgot to journal for it unfortunately. short and
   sweet.
 autoPoster: true
+cover: /images/posters/diary-lookback.jpg
 ---
