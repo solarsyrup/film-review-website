@@ -3,6 +3,7 @@ title: Look Back
 slug: lookback
 medium: Film
 date: 2026-12-29
+publishedAt: '2027-01-01T23:58:10-05:00'
 year: 2024
 creator: Kiyotaka Oshiyama
 rating: 4.5
