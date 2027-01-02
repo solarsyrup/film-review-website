@@ -9,6 +9,7 @@ rating: 3
 favorite: false
 medium: Film
 autoPoster: true
+cover: /images/posters/reviews-jumanji-3.jpg
 ---
 I was dragged out of the house by my family today to go see a movie. For christ's sake it's been a week since we did this last, on Christmas, and furthermore we went to see a *Jumanji* movie. I tried pleading to go see something like *The Debut*, something I had heard good things about. Unfortunately, I did not get my way.
 
