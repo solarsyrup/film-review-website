@@ -12,4 +12,5 @@ note: >-
   entertaining film; probably also deserves full review but I don't feel like
   writing one at the moment because of my extremely long entry for FOTY 2026.
 autoPoster: true
+cover: /images/posters/diary-free-guy.jpg
 ---
