@@ -4,10 +4,11 @@ director: Jeff Fowler
 year: 2026
 slug: sonic-3
 date: 2026-12-30
-publishedAt: '2026-12-31T16:49:00-05:00'
+publishedAt: 2026-12-31T16:49:00-05:00
 rating: 3.5
 favorite: false
 medium: Film
+cover: /images/large.STH3_INTL_DGTL_2025x3000_Online_Payoff_KeyArt_Montage_UK.jpg.ad12b1ef79ccad6b186b05013a01e067-358979491.jpg
 autoPoster: true
 ---
 On the final part of my car ride home from Ohio, I watched Sonic the Hedgehog 3. And it was okay. I didn’t really like it as much as Sonic 2, but I think all three films are roughly the same quality, if that makes sense.
